@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-194638-6488-InitialSegmentsMinimizeLargestSidonSubsetsOfPowers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "182ff3fa4c4f1ec9d8b30df133c7359a52e77fe28cccdb73352c45ce18c81372",
+      "source": {
+        "revision": "eee2d5a667c7094b4342b02bfc124e4280fa5deb",
+        "path": "README.md",
+        "sha256": "6287b92a0e9ea00a694bf5e03a76b36289c496bcf2a1d8575d79b96f89202fab",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 7, printed p. 109, PDF p. 21, nonlinear-equations paragraph, question asking if the initial segment attains the minimum for the power images.",
+        "prior_credit": "Erdős asked whether the minimum is attained by the initial positive interval. Bloom restates the square case under Problem 773 and the power comparison under Problem 1206."
+      },
+      "reading": {
+        "en": {
+          "statement": "For integers $k\\ge 2$ and $N\\ge 1$, let $g_k(A)$ be the maximum size of a Sidon subset of $\\{a^k:a\\in A\\}$. Does $g_k(A)\\ge g_k(\\{1,\\ldots,N\\})$ hold for every $N$-element set $A\\subseteq\\mathbb{Z}$?",
+          "title": "Do initial segments minimize the largest Sidon subsets of powers?",
+          "value": "The target compares the extremal cardinalities directly and retains the original quantifier over integer bases. It includes the square case."
+        },
+        "zh": {
+          "statement": "对整数 $k\\ge 2$ 和 $N\\ge 1$，令 $g_k(A)$ 表示 $\\{a^k:a\\in A\\}$ 中最大 Sidon 子集的基数。是否每个含 $N$ 个元素的集合 $A\\subseteq\\mathbb{Z}$ 都满足 $g_k(A)\\ge g_k(\\{1,\\ldots,N\\})$？",
+          "title": "初始正整数区间是否使幂值中的最大 Sidon 子集最小？",
+          "value": "目标直接比较两个极值基数，保留对整数底数集合的量化，并包含平方情形。"
+        }
+      }
+    }
+  }
 }
